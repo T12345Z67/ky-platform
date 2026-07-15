@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>考研政策咨询助手 - 问题汇总和改进意见</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f7fa;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            opacity: 0.9;
+            font-size: 14px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            color: #667eea;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .section-title span {
+            width: 4px;
+            height: 24px;
+            background: #667eea;
+            border-radius: 2px;
+        }
+
+        .problem-card {
+            background: #fef2f2;
+            border-left: 4px solid #ef4444;
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .problem-title {
+            font-weight: 600;
+            color: #dc2626;
+            margin-bottom: 8px;
+        }
+
+        .solution-card {
+            background: #f0fdf4;
+            border-left: 4px solid #10b981;
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .solution-title {
+            font-weight: 600;
+            color: #059669;
+            margin-bottom: 8px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .image-caption {
+            background: #f8fafc;
+            padding: 12px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .feature-title {
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 8px;
+        }
+
+        .feature-desc {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .priority-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-right: 8px;
+        }
+
+        .priority-high {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .priority-medium {
+            background: #fef3c7;
+            color: #d97706;
+        }
+
+        .priority-low {
+            background: #dbeafe;
+            color: #2563eb;
+        }
+
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .checklist li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .checklist li:last-child {
+            border-bottom: none;
+        }
+
+        .check-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .check-green {
+            background: #dcfce7;
+            color: #16a34a;
+        }
+
+        .check-red {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e2e8f0;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -26px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #667eea;
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px #e2e8f0;
+        }
+
+        .timeline-title {
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 5px;
+        }
+
+        .timeline-desc {
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .comparison-table th {
+            background: #f8fafc;
+            font-weight: 600;
+            color: #334155;
+        }
+
+        .comparison-table tr:hover {
+            background: #f8fafc;
+        }
+
+        .status-badge {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .status-bad {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .status-good {
+            background: #dcfce7;
+            color: #16a34a;
+        }
+
+        .status-medium {
+            background: #fef3c7;
+            color: #d97706;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .summary-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .summary-number {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .summary-label {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .summary-high {
+            color: #dc2626;
+        }
+
+        .summary-medium {
+            color: #d97706;
+        }
+
+        .summary-low {
+            color: #2563eb;
+        }
+
+        .summary-total {
+            color: #667eea;
+        }
+
+        .issue-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .issue-table th,
+        .issue-table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+        }
+
+        .issue-table th {
+            background: #fef2f2;
+            font-weight: 600;
+            color: #dc2626;
+            font-size: 12px;
+        }
+
+        .issue-table tr:hover {
+            background: #fef2f2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .section {
+                padding: 20px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .summary-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 考研政策咨询助手 - 问题汇总和改进意见</h1>
+            <p>基于用户测试反馈，对现有系统问题进行全面汇总并提出改进方案</p>
+        </header>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>一、问题汇总</span>
+            </div>
+
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <div class="summary-number summary-total">12</div>
+                    <div class="summary-label">问题总数</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-number summary-high">5</div>
+                    <div class="summary-label">高优先级</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-number summary-medium">5</div>
+                    <div class="summary-label">中优先级</div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-number summary-low">2</div>
+                    <div class="summary-label">低优先级</div>
+                </div>
+            </div>
+
+            <table class="issue-table">
+                <thead>
+                    <tr>
+                        <th>编号</th>
+                        <th>问题描述</th>
+                        <th>模块</th>
+                        <th>严重程度</th>
+                        <th>状态</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Q001</td>
+                        <td>意图分类准确率低，无法处理语义相近句子</td>
+                        <td>意图识别</td>
+                        <td><span class="priority-badge priority-high">高</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q002</td>
+                        <td>多意图混合时无法准确判断主意图</td>
+                        <td>意图识别</td>
+                        <td><span class="priority-badge priority-high">高</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q003</td>
+                        <td>置信度计算过于简单，无法反映真实可靠性</td>
+                        <td>意图识别</td>
+                        <td><span class="priority-badge priority-medium">中</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q004</td>
+                        <td>缺乏上下文理解能力</td>
+                        <td>意图识别</td>
+                        <td><span class="priority-badge priority-high">高</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q005</td>
+                        <td>缺少侧边栏，无法展示常见问题和分类</td>
+                        <td>界面设计</td>
+                        <td><span class="priority-badge priority-high">高</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q006</td>
+                        <td>消息气泡样式单一，缺乏层次感</td>
+                        <td>界面设计</td>
+                        <td><span class="priority-badge priority-medium">中</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q007</td>
+                        <td>没有表情或快捷回复功能</td>
+                        <td>界面设计</td>
+                        <td><span class="priority-badge priority-medium">中</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q008</td>
+                        <td>移动端适配不够优化</td>
+                        <td>界面设计</td>
+                        <td><span class="priority-badge priority-medium">中</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q009</td>
+                        <td>FAQ知识库检索功能缺失</td>
+                        <td>功能模块</td>
+                        <td><span class="priority-badge priority-high">高</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q010</td>
+                        <td>对话历史记录与管理功能缺失</td>
+                        <td>功能模块</td>
+                        <td><span class="priority-badge priority-medium">中</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q011</td>
+                        <td>响应速度较慢，缺乏加载状态提示</td>
+                        <td>用户体验</td>
+                        <td><span class="priority-badge priority-low">低</span></td>
+                        <td>待改进</td>
+                    </tr>
+                    <tr>
+                        <td>Q012</td>
+                        <td>意图识别结果展示不够直观</td>
+                        <td>用户体验</td>
+                        <td><span class="priority-badge priority-low">低</span></td>
+                        <td>待改进</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="margin-top: 20px; padding: 15px; background: #fff3cd; border-radius: 8px; border-left: 4px solid #ffc107;">
+                <strong>📊 问题分布分析：</strong><br>
+                - <strong>意图识别模块</strong>（4个问题）：占比33%，是问题最集中的模块，核心问题是准确率和上下文理解能力不足<br>
+                - <strong>界面设计模块</strong>（4个问题）：占比33%，主要集中在功能完整性和视觉体验方面<br>
+                - <strong>功能模块</strong>（2个问题）：占比17%，缺少FAQ和对话历史等核心功能<br>
+                - <strong>用户体验模块</strong>（2个问题）：占比17%，涉及响应速度和信息展示<br>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>二、问题诊断与分析</span>
+            </div>
+
+            <div class="problem-card">
+                <div class="problem-title">🔴 问题1：意图分类准确率低</div>
+                <p>当前系统使用简单的关键词匹配规则进行意图分类，存在以下缺陷：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #64748b;">
+                    <li>无法处理语义相近但关键词不同的句子</li>
+                    <li>多意图混合时无法准确判断主意图</li>
+                    <li>置信度计算过于简单，无法反映真实分类可靠性</li>
+                    <li>缺乏上下文理解能力</li>
+                </ul>
+            </div>
+
+            <div class="problem-card">
+                <div class="problem-title">🔴 问题2：界面设计简陋</div>
+                <p>当前界面存在以下问题：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #64748b;">
+                    <li>缺少侧边栏，无法展示常见问题和分类</li>
+                    <li>消息气泡样式单一，缺乏层次感</li>
+                    <li>没有表情或快捷回复功能</li>
+                    <li>移动端适配不够优化</li>
+                </ul>
+            </div>
+
+            <div class="problem-card">
+                <div class="problem-title">🟡 问题3：功能不完善</div>
+                <p>缺少以下核心功能：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #64748b;">
+                    <li>FAQ知识库检索功能缺失</li>
+                    <li>对话历史记录与管理</li>
+                    <li>多轮对话中意图的连贯性处理</li>
+                    <li>用户反馈与评价功能</li>
+                </ul>
+            </div>
+
+            <div class="problem-card">
+                <div class="problem-title">🟡 问题4：用户体验不佳</div>
+                <p>影响用户体验的问题：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #64748b;">
+                    <li>响应速度较慢，缺乏加载状态提示</li>
+                    <li>没有快捷提问按钮</li>
+                    <li>意图识别结果展示不够直观</li>
+                    <li>无法分享或导出对话内容</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>三、改进方案设计</span>
+            </div>
+
+            <div class="image-container">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Modern%20AI%20chatbot%20interface%20design%20for%20graduate%20exam%20consultation%20with%20purple%20theme%20and%20clean%20UI%20layout&image_size=landscape_16_9" alt="改进后的界面设计示意图">
+                <div class="image-caption">图1：改进后的界面设计示意图</div>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-title">✅ 方案1：升级意图分类模型</div>
+                <p><span class="priority-badge priority-high">高优先级</span>将规则匹配升级为基于机器学习的分类模型：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #334155;">
+                    <li>使用预训练中文BERT模型（如bert-base-chinese）进行微调</li>
+                    <li>增加意图分类训练数据量，覆盖更多场景</li>
+                    <li>实现多意图识别能力</li>
+                    <li>添加上下文感知的意图追踪</li>
+                </ul>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-title">✅ 方案2：重构界面设计</div>
+                <p><span class="priority-badge priority-high">高优先级</span>采用现代化设计理念：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #334155;">
+                    <li>添加左侧FAQ分类导航栏</li>
+                    <li>优化消息气泡设计，增加阴影和层次感</li>
+                    <li>添加快捷提问按钮（热门问题）</li>
+                    <li>实现深色/浅色主题切换</li>
+                    <li>优化移动端响应式布局</li>
+                </ul>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-title">✅ 方案3：完善核心功能</div>
+                <p><span class="priority-badge priority-medium">中优先级</span>增加以下功能模块：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #334155;">
+                    <li>FAQ知识库检索与匹配</li>
+                    <li>对话历史记录（本地存储）</li>
+                    <li>意图置信度可视化展示</li>
+                    <li>用户反馈与评分功能</li>
+                    <li>对话内容导出（文本格式）</li>
+                </ul>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-title">✅ 方案4：提升用户体验</div>
+                <p><span class="priority-badge priority-medium">中优先级</span>优化交互体验：</p>
+                <ul style="margin-left: 20px; margin-top: 8px; color: #334155;">
+                    <li>添加消息发送动画效果</li>
+                    <li>实现打字机效果展示回复</li>
+                    <li>增加快捷回复按钮</li>
+                    <li>优化加载状态提示</li>
+                    <li>添加意图分类结果的详细解释</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>四、改进前后对比</span>
+            </div>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>维度</th>
+                        <th>改进前</th>
+                        <th>改进后</th>
+                        <th>预期效果</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>意图分类</td>
+                        <td><span class="status-badge status-bad">规则匹配</span></td>
+                        <td><span class="status-badge status-good">BERT微调</span></td>
+                        <td>准确率提升至90%以上</td>
+                    </tr>
+                    <tr>
+                        <td>界面设计</td>
+                        <td><span class="status-badge status-medium">基础样式</span></td>
+                        <td><span class="status-badge status-good">现代化UI</span></td>
+                        <td>用户满意度提升</td>
+                    </tr>
+                    <tr>
+                        <td>FAQ检索</td>
+                        <td><span class="status-badge status-bad">无</span></td>
+                        <td><span class="status-badge status-good">向量检索</span></td>
+                        <td>常见问题秒级响应</td>
+                    </tr>
+                    <tr>
+                        <td>上下文理解</td>
+                        <td><span class="status-badge status-bad">无</span></td>
+                        <td><span class="status-badge status-good">支持多轮</span></td>
+                        <td>对话更连贯自然</td>
+                    </tr>
+                    <tr>
+                        <td>响应速度</td>
+                        <td><span class="status-badge status-medium">中等</span></td>
+                        <td><span class="status-badge status-good">优化</span></td>
+                        <td>减少等待时间</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="image-container" style="margin-top: 30px;">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Comparison%20chart%20showing%20improvement%20in%20AI%20chatbot%20performance%20metrics%20before%20and%20after%20optimization&image_size=landscape_16_9" alt="改进前后性能对比">
+                <div class="image-caption">图2：改进前后性能指标对比</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>五、实施路线图</span>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-title">第一阶段：核心优化（1-2天）</div>
+                    <div class="timeline-desc">升级意图分类模型为BERT微调，优化API调用逻辑，提升响应速度</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-title">第二阶段：界面重构（1-2天）</div>
+                    <div class="timeline-desc">重新设计界面布局，添加侧边栏、快捷回复、主题切换等功能</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-title">第三阶段：功能完善（2-3天）</div>
+                    <div class="timeline-desc">添加FAQ知识库、对话历史、用户反馈等功能模块</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-title">第四阶段：测试优化（1天）</div>
+                    <div class="timeline-desc">全面测试、修复Bug、优化性能、撰写文档</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>六、改进后功能清单</span>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <div class="feature-title">智能意图识别</div>
+                    <div class="feature-desc">基于BERT的深度学习模型，支持多意图识别和上下文理解</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <div class="feature-title">FAQ知识库</div>
+                    <div class="feature-desc">内置考研常见问题库，快速匹配并展示标准答案</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <div class="feature-title">多轮对话</div>
+                    <div class="feature-desc">支持上下文关联的多轮对话，对话更连贯自然</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">意图可视化</div>
+                    <div class="feature-desc">直观展示意图分类结果和置信度，支持详细解释</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <div class="feature-title">精美界面</div>
+                    <div class="feature-desc">现代化UI设计，支持深色模式和移动端适配</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-title">快速响应</div>
+                    <div class="feature-desc">优化的API调用和本地缓存，减少等待时间</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>七、自检清单</span>
+            </div>
+
+            <ul class="checklist">
+                <li><span class="check-icon check-red">✗</span> 意图分类准确率达到90%以上</li>
+                <li><span class="check-icon check-red">✗</span> 支持多意图识别</li>
+                <li><span class="check-icon check-red">✗</span> 添加FAQ知识库检索</li>
+                <li><span class="check-icon check-red">✗</span> 实现上下文感知的多轮对话</li>
+                <li><span class="check-icon check-red">✗</span> 优化界面设计，添加侧边栏</li>
+                <li><span class="check-icon check-red">✗</span> 添加快捷回复按钮</li>
+                <li><span class="check-icon check-green">✓</span> 安全规则拦截功能（已有）</li>
+                <li><span class="check-icon check-green">✓</span> 费用/退费免责声明（已有）</li>
+                <li><span class="check-icon check-red">✗</span> 用户反馈与评价功能</li>
+                <li><span class="check-icon check-red">✗</span> 对话历史记录与管理</li>
+            </ul>
+
+            <div class="image-container" style="margin-top: 30px;">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Roadmap%20infographic%20for%20AI%20chatbot%20improvement%20with%20milestones%20and%20checkpoints&image_size=landscape_16_9" alt="改进路线图">
+                <div class="summary-label">图3：改进实施路线图</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span></span>
+                <span>八、总结与建议</span>
+            </div>
+
+            <p style="margin-bottom: 15px; color: #334155;">当前系统实现了基本的聊天和意图识别功能，但在以下方面需要重点改进：</p>
+
+            <ol style="margin-left: 20px; margin-bottom: 20px; color: #64748b;">
+                <li><strong>模型能力提升</strong>：从规则匹配升级为深度学习模型是提升准确率的关键</li>
+                <li><strong>功能完整性</strong>：缺少FAQ知识库和对话管理等核心功能</li>
+                <li><strong>用户体验优化</strong>：界面设计和交互体验需要全面升级</li>
+                <li><strong>性能优化</strong>：减少响应时间，提升流畅度</li>
+            </ol>
+
+            <p style="background: #e0e7ff; padding: 15px; border-radius: 8px; color: #4338ca;">
+                <strong>📌 核心建议：</strong>优先完成第一阶段（模型升级）和第二阶段（界面重构），这两项是影响用户体验最直接的改进。FAQ知识库和对话历史可以在后续迭代中逐步完善。
+            </p>
+        </section>
+
+        <footer>
+            <p>考研政策咨询助手 - 问题汇总和改进意见</p>
+            <p style="margin-top: 5px;">生成时间：2026年7月14日</p>
+        </footer>
+    </div>
+</body>
+</html>

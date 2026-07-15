@@ -1,0 +1,1298 @@
+{
+  "meta": {
+    "version": "1.2",
+    "scope": "p1_hunan_cs_ds_ai",
+    "scope_note": "P1 深耕：湖南省 + 计算机类 / 软件工程 / 电子信息 / 数据科学 / 人工智能（含挂靠方向）。非全国库。",
+    "updated_at": "2026-07-15",
+    "verify_disclaimer": "条目为教学示范整理，精确招生数字能缺则缺；请以研招网与各校研究生院最新简章为准。",
+    "score_note": "score_history 为一志愿复试线（近三年优先），不是录取最低分/平均分；confidence=high 多为院校公示，low 含国家线参考或口径冲突，使用前请核对研院。"
+  },
+  "programs": [
+    {
+      "id": "HN-001",
+      "school_name": "湖南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS",
+        "计科"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲"
+      ],
+      "exam_subjects_summary": "政/英一/数一/专业课（以简章为准）",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:300 / 2024:300 / 2023:310（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "省内顶尖选择之一；推免与统考名额请核对当年目录",
+      "official_check": "研招网查湖南大学计算机学硕目录，并打开湖南大学研究生院核对简章",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湖南大学研究生院",
+          "url": "https://yjsy.hnu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含院校公示复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 300,
+          "single_100": 50,
+          "single_gt100": 70,
+          "metric": "一志愿复试线",
+          "note": "信息科学与工程学院口径；过线≠录取",
+          "confidence": "medium",
+          "source": "学院复试细则/公开汇总"
+        },
+        {
+          "year": 2024,
+          "retest_total": 300,
+          "single_100": 50,
+          "single_gt100": 70,
+          "metric": "一志愿复试线",
+          "note": "信息科学与工程学院口径",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 310,
+          "single_100": 50,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "工学相关校/院线口径",
+          "confidence": "high",
+          "source": "研招网转载湖大复试基本分数线"
+        }
+      ]
+    },
+    {
+      "id": "HN-002",
+      "school_name": "湖南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "软件工程",
+      "major_tags": [
+        "软件工程",
+        "软工",
+        "计算机"
+      ],
+      "degree_type": "专硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲",
+        "稳"
+      ],
+      "exam_subjects_summary": "政/英二/数二/专业课（以简章为准）",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:364 / 2024:319 / 2023:335（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "专硕学费与学制以当年简章为准",
+      "official_check": "研招网查湖南大学软件工程专硕，并核对研究生院通知",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湖南大学研究生院",
+          "url": "https://yjsy.hnu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含公开汇总复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 364,
+          "single_100": 50,
+          "single_gt100": 70,
+          "metric": "一志愿复试线",
+          "note": "对照信息学院「电子信息-软件工程」方向公示；请核对当年代码",
+          "confidence": "medium",
+          "source": "学院复试名单/社群核对表"
+        },
+        {
+          "year": 2024,
+          "retest_total": 319,
+          "single_100": 50,
+          "single_gt100": 70,
+          "metric": "一志愿复试线",
+          "note": "对照电子信息-软件方向",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 335,
+          "single_100": 55,
+          "single_gt100": 85,
+          "metric": "一志愿复试线",
+          "note": "历史口径，方向合并后请以当年细则为准",
+          "confidence": "low",
+          "source": "公开汇总"
+        }
+      ]
+    },
+    {
+      "id": "HN-003",
+      "school_name": "中南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS",
+        "计科"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲"
+      ],
+      "exam_subjects_summary": "政/英一/数一/专业课（以简章为准）",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:340 / 2024:320 / 2023:365（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "竞争激烈；请核对院系与研究方向招生限制",
+      "official_check": "研招网查中南大学计算机相关目录，并打开中南大学研究生院核对",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "中南大学研究生院",
+          "url": "https://gra.csu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含院校公示复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 340,
+          "single_100": 50,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "计算机学院二次划线",
+          "confidence": "high",
+          "source": "中南计算机学院2025复试方案"
+        },
+        {
+          "year": 2024,
+          "retest_total": 320,
+          "single_100": 55,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "计算机学院",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 365,
+          "single_100": 55,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "计算机学院二次划线",
+          "confidence": "high",
+          "source": "中南计算机学院2023复试分数线公示"
+        }
+      ]
+    },
+    {
+      "id": "HN-004",
+      "school_name": "中南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "人工智能",
+      "major_tags": [
+        "人工智能",
+        "AI",
+        "计算机",
+        "智能"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲"
+      ],
+      "exam_subjects_summary": "以招生简章与专业目录为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:360 / 2024:暂缺 / 2023:385（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "是否按独立专业代码招生、名额多少，须以当年目录为准",
+      "official_check": "研招网检索中南大学「人工智能」及相关学院招生目录",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "中南大学研究生院",
+          "url": "https://gra.csu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含院校公示复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 360,
+          "single_100": 50,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "对照计算机学院电子信息类口径；AI可能挂靠0854xx",
+          "confidence": "medium",
+          "source": "中南计算机学院2025复试方案"
+        },
+        {
+          "year": 2024,
+          "retest_total": null,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "待核验学院当年细则",
+          "confidence": "low",
+          "source": ""
+        },
+        {
+          "year": 2023,
+          "retest_total": 385,
+          "single_100": 55,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "085402人工智能等",
+          "confidence": "high",
+          "source": "中南计算机学院2023复试分数线公示"
+        }
+      ]
+    },
+    {
+      "id": "HN-005",
+      "school_name": "湖南师范大学",
+      "school_tier": "211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲",
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:305 / 2024:273 / 2023:333（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "请区分学硕/专硕及学院差异",
+      "official_check": "研招网查湖南师范大学计算机相关专业目录",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湖南师大研究生院",
+          "url": "https://yjsy.hunnu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 305,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "第三方汇总的学院线；另有来源记为国家线260，务必查信息学院当年名单",
+          "confidence": "low",
+          "source": "公开汇总（存在口径冲突）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "接近/等于国家线；是否二次划线请查官网",
+          "confidence": "low",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 333,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "第三方汇总学院线",
+          "confidence": "low",
+          "source": "公开汇总"
+        }
+      ]
+    },
+    {
+      "id": "HN-006",
+      "school_name": "湘潭大学",
+      "school_tier": "双一流",
+      "region": "湘潭",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:268 / 2024:278 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "省内双一流；具体院线以公布为准",
+      "official_check": "研招网查湘潭大学计算机学硕目录并核对研究生院通知",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湘潭大学研究生院",
+          "url": "https://yjsc.xtu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含公开汇总复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 268,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "信息工程学院公示口径（公开库）",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2024,
+          "retest_total": 278,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "信息工程学院",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "接近国家线",
+          "confidence": "medium",
+          "source": "公开汇总"
+        }
+      ]
+    },
+    {
+      "id": "HN-007",
+      "school_name": "湘潭大学",
+      "school_tier": "双一流",
+      "region": "湘潭",
+      "province": "湖南",
+      "major_name": "软件工程",
+      "major_tags": [
+        "软件工程",
+        "软工",
+        "计算机"
+      ],
+      "degree_type": "专硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "专硕学制学费请核对简章",
+      "official_check": "研招网查湘潭大学软件工程专硕",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湘潭大学研究生院",
+          "url": "https://yjsc.xtu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "专硕未单独核验到完整三年院线时，先给国家线参考",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "专硕未单独核验到完整三年院线时，先给国家线参考",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "专硕未单独核验到完整三年院线时，先给国家线参考",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-008",
+      "school_name": "长沙理工大学",
+      "school_tier": "双非",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:320 / 2024:292 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "省内双非热门选择；报录比请查院网公示",
+      "official_check": "研招网查长沙理工大学计算机相关目录",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "长沙理工研究生院",
+          "url": "https://www.csust.edu.cn/yjsy/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含院校公示复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 320,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "计算机与通信工程学院自主划线",
+          "confidence": "high",
+          "source": "长沙理工研究生院2025复试方案"
+        },
+        {
+          "year": 2024,
+          "retest_total": 292,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "计算机与通信工程学院自主划线",
+          "confidence": "high",
+          "source": "长沙理工研究生院2024复试方案"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "未核验到更高专业线时按国家线A类工学参考",
+          "confidence": "low",
+          "source": "国家线A类工学"
+        }
+      ]
+    },
+    {
+      "id": "HN-009",
+      "school_name": "长沙理工大学",
+      "school_tier": "双非",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "电子信息（人工智能方向）",
+      "major_tags": [
+        "人工智能",
+        "AI",
+        "电子信息",
+        "智能"
+      ],
+      "degree_type": "专硕",
+      "parent_major": "电子信息",
+      "is_direction_only": true,
+      "strength_fit": [
+        "稳",
+        "保"
+      ],
+      "exam_subjects_summary": "以电子信息专硕简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "多为电子信息专硕下的研究方向，非必然独立「人工智能」专业代码；请核对目录与研究方向招生说明。学校人工智能学院等建制变化以官网为准。",
+      "official_check": "研招网查长沙理工大学电子信息专硕，并在简章中核对人工智能相关方向",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "长沙理工研究生院",
+          "url": "https://www.csust.edu.cn/yjsy/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范（挂靠说明）",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "挂靠方向；若未出现在自主划线表则常执行国家线，请查人工智能学院/电信学院细则",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "挂靠方向；若未出现在自主划线表则常执行国家线，请查人工智能学院/电信学院细则",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "挂靠方向；若未出现在自主划线表则常执行国家线，请查人工智能学院/电信学院细则",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-010",
+      "school_name": "长沙学院",
+      "school_tier": "双非",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "电子信息（人工智能方向）",
+      "major_tags": [
+        "人工智能",
+        "AI",
+        "电子信息"
+      ],
+      "degree_type": "专硕",
+      "parent_major": "电子信息",
+      "is_direction_only": true,
+      "strength_fit": [
+        "保",
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": "硕士点获批时间较新，招生规模请以当年目录为准",
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "新获批硕士点需特别核对是否已正式招生、招生人数与考试科目",
+      "official_check": "研招网查长沙学院电子信息专硕是否开放及研究方向",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "长沙学院研究生处",
+          "url": "https://www.ccsu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范（挂靠说明）",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "新点/挂靠；以研招网是否正式招生及学院细则为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "新点/挂靠；以研招网是否正式招生及学院细则为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "新点/挂靠；以研招网是否正式招生及学院细则为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-011",
+      "school_name": "湖南工商大学",
+      "school_tier": "双非",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "人工智能",
+      "major_tags": [
+        "人工智能",
+        "AI",
+        "智能",
+        "计算机"
+      ],
+      "degree_type": "专硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "保",
+        "稳"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "请核对当年是独立专业点还是相关学科方向；以研招网目录为准",
+      "official_check": "研招网检索湖南工商大学人工智能及相关专业目录",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湖南工商大学研究生院",
+          "url": "https://yanjiusheng.hutb.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "双非热门点；多数年份参考国家线，是否二次划线请查研究生院",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "双非热门点；多数年份参考国家线，是否二次划线请查研究生院",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "双非热门点；多数年份参考国家线，是否二次划线请查研究生院",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-012",
+      "school_name": "湖南科技大学",
+      "school_tier": "双非",
+      "region": "湘潭",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "稳",
+        "保"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "请核对学院与方向",
+      "official_check": "研招网查湖南科技大学计算机相关专业",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "请以湖南科技大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "请以湖南科技大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "请以湖南科技大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-013",
+      "school_name": "湖南工业大学",
+      "school_tier": "双非",
+      "region": "株洲",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "保"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "非长沙市区，通勤与城市偏好请自行权衡",
+      "official_check": "研招网查湖南工业大学计算机相关专业",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "请以湖南工业大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "请以湖南工业大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "请以湖南工业大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-014",
+      "school_name": "南华大学",
+      "school_tier": "双非",
+      "region": "衡阳",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "保"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "地市院校；请核对招生学院",
+      "official_check": "研招网查南华大学计算机相关专业",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "请以南华大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "请以南华大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "请以南华大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    },
+    {
+      "id": "HN-015",
+      "school_name": "湖南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "电子信息",
+      "major_tags": [
+        "电子信息",
+        "人工智能",
+        "AI",
+        "计算机"
+      ],
+      "degree_type": "专硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "冲",
+        "稳"
+      ],
+      "exam_subjects_summary": "以电子信息专硕简章为准；人工智能相关多为方向",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:349 / 2024:356 / 2023:370（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "问「人工智能」时可能命中本条：请在简章中确认是否含 AI 方向及导师组",
+      "official_check": "研招网查湖南大学电子信息专硕及研究方向",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "湖南大学研究生院",
+          "url": "https://yjsy.hnu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范（与AI检索关联）｜含公开汇总复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 349,
+          "single_100": 50,
+          "single_gt100": 70,
+          "metric": "一志愿复试线",
+          "note": "对照信息学院电子信息-计算机技术方向；AI/通信等方向线可能更高",
+          "confidence": "medium",
+          "source": "公开汇总/复试名单"
+        },
+        {
+          "year": 2024,
+          "retest_total": 356,
+          "single_100": 50,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "对照电子信息-计算机技术方向",
+          "confidence": "medium",
+          "source": "公开汇总"
+        },
+        {
+          "year": 2023,
+          "retest_total": 370,
+          "single_100": 60,
+          "single_gt100": 90,
+          "metric": "一志愿复试线",
+          "note": "历史口径，方向调整后请核对",
+          "confidence": "low",
+          "source": "公开汇总"
+        }
+      ]
+    },
+    {
+      "id": "HN-016",
+      "school_name": "中南大学",
+      "school_tier": "985/211/双一流",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "数据科学与大数据技术相关方向",
+      "major_tags": [
+        "数据科学",
+        "大数据",
+        "计算机",
+        "统计学"
+      ],
+      "degree_type": "学硕",
+      "parent_major": "计算机科学与技术或相关交叉",
+      "is_direction_only": true,
+      "strength_fit": [
+        "冲"
+      ],
+      "exam_subjects_summary": "交叉方向考试科目以当年目录为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:340 / 2024:320 / 2023:365（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "「数据科学」在部分院校为方向或交叉培养，未必有独立专业代码；务必在研招网按关键词检索当年目录",
+      "official_check": "研招网用「数据」「大数据」「人工智能」等关键词检索中南大学目录",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "中南大学研究生院",
+          "url": "https://gra.csu.edu.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范（方向级，需官网复核）",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 340,
+          "single_100": 50,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "交叉方向常对照计算机学院计科线；务必确认招生学院",
+          "confidence": "low",
+          "source": "对照HN-003计科线"
+        },
+        {
+          "year": 2024,
+          "retest_total": 320,
+          "single_100": 55,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "对照计科线",
+          "confidence": "low",
+          "source": "对照HN-003"
+        },
+        {
+          "year": 2023,
+          "retest_total": 365,
+          "single_100": 55,
+          "single_gt100": 80,
+          "metric": "一志愿复试线",
+          "note": "对照计科线",
+          "confidence": "low",
+          "source": "对照HN-003"
+        }
+      ]
+    },
+    {
+      "id": "HN-017",
+      "school_name": "长沙理工大学",
+      "school_tier": "双非",
+      "region": "长沙",
+      "province": "湖南",
+      "major_name": "软件工程",
+      "major_tags": [
+        "软件工程",
+        "软工",
+        "计算机"
+      ],
+      "degree_type": "专硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "稳",
+        "保"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:322 / 2024:316 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "请核对招生学院与学费",
+      "official_check": "研招网查长沙理工大学软件工程专硕",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        },
+        {
+          "title": "长沙理工研究生院",
+          "url": "https://www.csust.edu.cn/yjsy/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范｜含公开汇总复试线",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 322,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "对照计通学院「计算机技术085404」自主划线；若目录为软工学硕083500则2025线为282",
+          "confidence": "medium",
+          "source": "长沙理工研究生院2025复试方案"
+        },
+        {
+          "year": 2024,
+          "retest_total": 316,
+          "single_100": null,
+          "single_gt100": null,
+          "metric": "一志愿复试线",
+          "note": "对照计算机技术085404；软工学硕083500为287",
+          "confidence": "medium",
+          "source": "长沙理工研究生院2024复试方案"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "未核验到更高线时按国家线参考",
+          "confidence": "low",
+          "source": "国家线A类工学"
+        }
+      ]
+    },
+    {
+      "id": "HN-018",
+      "school_name": "吉首大学",
+      "school_tier": "双非",
+      "region": "吉首",
+      "province": "湖南",
+      "major_name": "计算机科学与技术",
+      "major_tags": [
+        "计算机",
+        "CS"
+      ],
+      "degree_type": "学硕",
+      "parent_major": null,
+      "is_direction_only": false,
+      "strength_fit": [
+        "保"
+      ],
+      "exam_subjects_summary": "以简章为准",
+      "admission_ratio": null,
+      "retest_line": "近3年一志愿复试线 2025:260 / 2024:273 / 2023:273（院线≠录取最低分，以官网为准）",
+      "quota_note": null,
+      "cross_major_friendly": null,
+      "tuition_note": null,
+      "risk_notes": "湘西地区；生活与城市偏好请自行评估",
+      "official_check": "研招网查吉首大学计算机相关专业是否招生",
+      "official_urls": [
+        {
+          "title": "研招网",
+          "url": "https://yz.chsi.com.cn/"
+        }
+      ],
+      "source": "人工整理·湖南P1示范",
+      "updated_at": "2026-07-15",
+      "verify_status": "partial",
+      "score_history": [
+        {
+          "year": 2025,
+          "retest_total": 260,
+          "single_100": 34,
+          "single_gt100": 51,
+          "metric": "一志愿复试线",
+          "note": "请以吉首大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2024,
+          "retest_total": 273,
+          "single_100": 37,
+          "single_gt100": 56,
+          "metric": "一志愿复试线",
+          "note": "请以吉首大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        },
+        {
+          "year": 2023,
+          "retest_total": 273,
+          "single_100": 38,
+          "single_gt100": 57,
+          "metric": "一志愿复试线",
+          "note": "请以吉首大学当年复试方案为准",
+          "confidence": "low",
+          "source": "教育部国家线A类工学（院网未公示更高专业线时的参考）"
+        }
+      ]
+    }
+  ]
+}

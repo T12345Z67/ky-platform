@@ -1,0 +1,41 @@
+{
+  "all_pass": true,
+  "results": [
+    {
+      "id": "B2",
+      "name": "FAQ>=20",
+      "pass": true,
+      "detail": "count=26"
+    },
+    {
+      "id": "B2b",
+      "name": "FAQ检索10题",
+      "pass": true,
+      "detail": "hits=10/10"
+    },
+    {
+      "id": "A5",
+      "name": "拒答规则",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "A6",
+      "name": "免责与开场白",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "A2",
+      "name": "API连通与多轮",
+      "pass": true,
+      "detail": "ok"
+    },
+    {
+      "id": "A7",
+      "name": "源码无硬编码Key",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
